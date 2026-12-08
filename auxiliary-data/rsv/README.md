@@ -134,7 +134,7 @@ interest regarding RSV testing trends:
   with the associated [metadata](https://github.com/PopHIVE/Ingest/blob/main/data/epic/measure_info.json)
 - [2018 - 2024 Data (csv)](https://github.com/ysph-dsde/PopHIVE_DataHub/blob/main/Data/Plot%20Files/Cosmos%20ED/rsv_testing_freq.csv)
 - [2023 - Aug2025 Data (parquet)](https://github.com/PopHIVE/Ingest/blob/main/data/bundle_respiratory/dist/rsv_testing_pct.parquet)
-
+- [2026_monthly_tests_with_gam_fits](https://github.com/PopHIVE/Ingest/blob/main/data/bundle_respiratory/dist/2026_monthly_tests_with_gam_fits): RSV testing trend data from the EPIC surveillance system from 2018 to 2026. An associated graph is available in the pophive folder: rsv_testing_gam.png
 
 Results of research performed with Epic Cosmos were obtained from the [PopHIVE 
 platform](https://github.com/PopHIVE/Ingest/tree/main), 
