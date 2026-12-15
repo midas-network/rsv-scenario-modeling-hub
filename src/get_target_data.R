@@ -89,8 +89,13 @@ census_pop <- dplyr::mutate(
 census_agegroup <- lapply(unique(age2st_age), function(age_grp) {
   age_min = as.numeric(strsplit(age_grp, "-")[[1]][1])
   age_max = as.numeric(strsplit(age_grp, "-")[[1]][2])
-  div = 1
-  if (age_min < 1 & age_max < 1) div = 2
+  if (age_min == 0 & age_max == 0.99) {
+    div = 1
+  } else if (age_min < 1 & age_max < 1) {
+    div = 2
+  } else {
+    div = 1
+  }
   if (age_min < 1) age_min <- 0
   if (age_max < 1)  age_max <- 0
   df <- dplyr::filter(census_pop, age >= age_min, age <= age_max)
